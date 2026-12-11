@@ -168,16 +168,6 @@ const PROJECTS = [
     tags: ["diy", "maker", "offline-first", "pwa"],
   },
   {
-    name: "bo1z-boost",
-    title: "bo1z-boost",
-    category: "Gaming",
-    lang: "Python / Shell",
-    desc: "Linux WebGPU launcher, native-resolution unlocker, persistent keybind seeder, and local remix loader for Black Ops 1 Zombies.",
-    repo: "https://github.com/Auxxed/bo1z-boost",
-    demo: "",
-    tags: ["webgpu", "gaming", "hyprland", "linux"],
-  },
-  {
     name: "omarchy-printer",
     title: "CUPS Printer & Scanner",
     category: "Desktop & CLI",
