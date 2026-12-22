@@ -105,6 +105,16 @@ const PROJECTS = [
     tags: ["openrgb", "rgb", "cli", "waybar"],
   },
   {
+    name: "omarchy-kbd-backlight",
+    title: "Keyboard Backlight",
+    category: "Hardware & Drivers",
+    lang: "Python / QML",
+    desc: "Laptop keyboard backlight and RGB control for the Omarchy bar with theme-accent sync, plus a wake fix for ASUS TUF keyboards that stay dark.",
+    repo: "https://github.com/Auxxed/omarchy-kbd-backlight",
+    demo: "",
+    tags: ["keyboard", "rgb", "asus-tuf", "quickshell"],
+  },
+  {
     name: "omarchy-sysload",
     title: "System Load Monitor",
     category: "Hardware & Drivers",
